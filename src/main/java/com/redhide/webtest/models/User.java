@@ -1,4 +1,4 @@
-package com.redhide.webtest.Models;
+package com.redhide.webtest.models;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -11,4 +11,10 @@ public class User {
     public Long id;
 
     public String name;
+
+    public User() {
+    }
+    public User(String name) {
+        this.name = name;
+    }
 }
